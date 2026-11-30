@@ -60,4 +60,3 @@ Untuk mencoba aplikasi, buka biodata lalu masuk ke SIAKAD. Buka formulir **Tamba
 
 - [Fajar Baskoro — Pengenalan Framework Code Igniter](https://fajarbaskoro.blogspot.com/2019/02/pbkk-2-pengenalan-framework-code-igniter.html)
 - [Dokumentasi CodeIgniter 3](https://codeigniter.com/userguide3/)
-- [SIAKAD pada materi tugas](https://github.com/awokowkw/PBKK-C/tree/main/SiakadCI)
