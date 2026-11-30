@@ -1,0 +1,11 @@
+{
+    "name": "andymartono11/pbkk-pertemuan9",
+    "description": "Latihan biodata dan SIAKAD CodeIgniter",
+    "require": {
+        "php": ">=8.0",
+        "ext-mbstring": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "codeigniter/framework": "3.1.13"
+    }
+}

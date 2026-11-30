@@ -1,0 +1,40 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #172840;
+    background: #edf2f4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: #172840; background: #edf2f4; }
+.top { background: #102739; color: #fff; }
+.wrap { width: min(1100px, 92%); margin: 0 auto; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 18px 0; }
+.top span { color: #afc5ce; font-weight: 400; }
+.top a { color: #fff; }
+main { padding: 32px 0 56px; }
+.hero { padding: clamp(24px, 6vw, 64px); color: #fff; background: #164a50; border-radius: 22px; }
+.compact { padding-block: 30px; }
+.hero h1 { margin: 0 0 12px; font-size: clamp(2.2rem, 5vw, 4.2rem); line-height: 1.06; }
+.hero p { margin: 0 0 20px; color: #e0f4f0; }
+.hero .eyebrow { margin-bottom: 10px; color: #b8e8d5; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.nav-links, .profile { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.hero .nav-links a { color: #fff; }
+.profile { margin: 24px 0; }
+dt { font-size: .82rem; color: #b8e8d5; }
+dd { margin: 4px 0 0; font-weight: 650; }
+.action { display: inline-block; border: 0; border-radius: 8px; padding: 9px 15px; background: #19534e; color: #fff; font: inherit; text-decoration: none; font-weight: 650; cursor: pointer; }
+.hero .action { background: #d6f3e6; color: #153b3a; }
+.panel { margin-top: 20px; padding: clamp(14px, 3vw, 30px); border: 1px solid #d4dfe4; border-radius: 14px; background: #fff; }
+.panel h2 { margin: 0 0 16px; font-size: 1.35rem; }
+small { margin-left: 8px; font-size: .78rem; color: #506579; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 12px 10px; border-bottom: 1px solid #dce5e8; vertical-align: top; }
+th { background: #f1f6f6; white-space: nowrap; }
+form { margin: 8px 0; }
+summary { color: #19534e; cursor: pointer; font-weight: 650; margin-bottom: 8px; }
+.fields { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+.fields label { display: grid; gap: 4px; font-size: .9rem; }
+.fields input { width: 100%; min-width: 135px; border: 1px solid #8298a4; border-radius: 6px; padding: 7px; font: inherit; }
+.danger { background: none; border: 1px solid #b78b8b; border-radius: 6px; padding: 4px 8px; color: #8c2929; cursor: pointer; }
+.notice { padding: 12px 16px; margin: 16px 0 0; border: 1px solid #71918b; border-radius: 8px; background: #e4f5ef; }

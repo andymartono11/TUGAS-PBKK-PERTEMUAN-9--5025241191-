@@ -1,0 +1,9 @@
+/vendor/
+/system/
+/data/*.sqlite*
+/.idea/
+/.vscode/
+/.vs/
+/bin/
+/obj/
+*.log
